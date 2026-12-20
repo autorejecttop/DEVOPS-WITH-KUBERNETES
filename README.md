@@ -3,3 +3,4 @@
 ## Chapter 2
 
 - [1.1.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.1/LOG-OUTPUT)
+- [1.2.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.2/TODO-APP)
