@@ -1,17 +1,14 @@
-# autorejecttop/todo-app:1.4
+# autorejecttop/todo-app:1.5
 
 Ran:
 
 ```
 kubectl apply -f manifests/deployment.yaml
+kubectl port-forward todo-app-<INSERT-RANDOM-STRING-HERE> 3000:8080
 ```
 
 Checked result using:
 
 ```
-kubectl logs -f todo-app-<INSERT-RANDOM-STRING-HERE>
+firefox 127.0.0.1:3000
 ```
-
-## Note
-
-- Defined an env var "PORT" to check whether the app works as intended
