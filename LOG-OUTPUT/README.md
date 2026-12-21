@@ -1,10 +1,9 @@
-# autorejecttop/log-output:1.1
+# autorejecttop/log-output:1.3
 
 Ran:
 
 ```
-docker build -t autorejecttop/log-output:1.1 .
-kubectl create deployment log-output --image=autorejecttop/log-output:1.1
+kubectl apply -f manifests/deployment.yaml
 ```
 
 Checked result using:
