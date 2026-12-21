@@ -1,9 +1,9 @@
-# autorejecttop/todo-app:1.2
+# autorejecttop/todo-app:1.4
 
 Ran:
 
 ```
-kubectl create deployment todo-app --image=autorejecttop/todo-app:1.2
+kubectl apply -f manifests/deployment.yaml
 ```
 
 Checked result using:
@@ -11,3 +11,7 @@ Checked result using:
 ```
 kubectl logs -f todo-app-<INSERT-RANDOM-STRING-HERE>
 ```
+
+## Note
+
+- Defined an env var "PORT" to check whether the app works as intended
