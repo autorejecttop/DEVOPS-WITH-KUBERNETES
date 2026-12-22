@@ -1,14 +1,17 @@
-# autorejecttop/todo-app:1.5
+# autorejecttop/todo-app:1.6
+
+Prerequisites:
+
+- Stopped all services on default namespace
 
 Ran:
 
 ```
-kubectl apply -f manifests/deployment.yaml
-kubectl port-forward todo-app-<INSERT-RANDOM-STRING-HERE> 3000:8080
+kubectl apply -f manifests/
 ```
 
 Checked result using:
 
 ```
-firefox 127.0.0.1:3000
+firefox http://localhost:8082/
 ```
