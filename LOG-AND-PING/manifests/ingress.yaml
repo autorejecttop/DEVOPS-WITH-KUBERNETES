@@ -1,9 +1,9 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: log-output-ing
+  name: log-and-ping-ing
   labels:
-    app.kubernetes.io/name: log-output-ing
+    app.kubernetes.io/name: log-and-ping-ing
 spec:
   rules:
     - http:
@@ -13,5 +13,12 @@ spec:
             backend:
               service:
                 name: log-output-svc
+                port:
+                  number: 3456
+          - pathType: Prefix
+            path: "/pingpong"
+            backend:
+              service:
+                name: ping-pong-svc
                 port:
                   number: 3456

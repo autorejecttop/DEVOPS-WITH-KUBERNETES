@@ -10,3 +10,4 @@
 - [1.6.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.6/TODO-APP)
 - [1.7.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.7/LOG-OUTPUT)
 - [1.8.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.8/TODO-APP)
+- [1.9.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.9/LOG-AND-PING)
