@@ -11,7 +11,19 @@ spec:
       labels:
         app: log-output
     spec:
+      volumes:
+        - name: shared-image
+          emptyDir: {}
       containers:
-        - name: log-output
-          image: autorejecttop/log-output:1.7
+        - name: log-output-generator
+          image: autorejecttop/log-output-generator:1.10
           imagePullPolicy: Always
+          volumeMounts:
+            - name: shared-image
+              mountPath: /usr/src/app/files
+        - name: log-output-reader
+          image: autorejecttop/log-output-reader:1.10
+          imagePullPolicy: Always
+          volumeMounts:
+            - name: shared-image
+              mountPath: /usr/src/app/files

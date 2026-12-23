@@ -1,8 +1,8 @@
-# autorejecttop/log-and-ping:1.9
+# autorejecttop/log-and-ping:1.10
 
 Prerequisites:
 
-- Stopped all services on default namespace
+- Stopped all deployments, services, and ingresses on default namespace
 
 Ran:
 
@@ -14,5 +14,6 @@ Checked result using:
 
 ```
 firefox http://localhost:8081/
-firefox http://localhost:8081/pingpong
+kubectl exec log-output-dep-<INSERT-RANDOM-STRING-HERE> -c log-output-generator -- cat /usr/src/app/files/log.txt
+kubectl exec log-output-dep-<INSERT-RANDOM-STRING-HERE> -c log-output-reader -- cat /usr/src/app/files/log.txt
 ```
