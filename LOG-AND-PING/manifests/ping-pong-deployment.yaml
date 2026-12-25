@@ -11,7 +11,14 @@ spec:
       labels:
         app: ping-pong
     spec:
+      volumes:
+        - name: shared-image
+          persistentVolumeClaim:
+            claimName: log-and-ping-pvc
       containers:
         - name: ping-pong
-          image: autorejecttop/ping-pong:1.9
+          image: autorejecttop/ping-pong:1.11
           imagePullPolicy: Always
+          volumeMounts:
+            - name: shared-image
+              mountPath: /usr/src/app/files
