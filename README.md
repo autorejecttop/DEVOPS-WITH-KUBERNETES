@@ -13,3 +13,4 @@
 - [1.9.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.9/LOG-AND-PING)
 - [1.10.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.10/LOG-AND-PING)
 - [1.11.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.11/LOG-AND-PING)
+- [1.12.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/1.12/TODO-APP)
