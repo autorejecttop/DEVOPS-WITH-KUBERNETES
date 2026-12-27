@@ -13,11 +13,10 @@ spec:
     spec:
       volumes:
         - name: shared-image
-          persistentVolumeClaim:
-            claimName: log-and-ping-pvc
+          emptyDir: {}
       containers:
         - name: ping-pong
-          image: autorejecttop/ping-pong:1.11
+          image: autorejecttop/ping-pong:2.1
           imagePullPolicy: Always
           volumeMounts:
             - name: shared-image

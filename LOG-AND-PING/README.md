@@ -1,4 +1,4 @@
-# autorejecttop/log-and-ping:1.11
+# autorejecttop/log-and-ping:2.1
 
 Prerequisites:
 
@@ -13,10 +13,6 @@ kubectl apply -f manifests/
 Checked result using:
 
 ```
+firefox http://localhost:8081/pingpong # many times
 firefox http://localhost:8081/
-firefox http://localhost:8081/pingpong
 ```
-
-Notes:
-
-- Stumbled upon directory permission issue

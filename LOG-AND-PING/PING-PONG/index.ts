@@ -18,5 +18,6 @@ Bun.serve({
 
       return response;
     },
+    "/pings": () => new Response(pings.toString()),
   },
 });
