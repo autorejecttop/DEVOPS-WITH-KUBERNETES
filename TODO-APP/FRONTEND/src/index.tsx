@@ -54,20 +54,9 @@ app.get("/", async (c) => {
     await Bun.write(timestampFilepath, new Date().toISOString());
   }
 
-  const todos = [
-    {
-      id: 1,
-      title: "Learn Kubernetes basics",
-    },
-    {
-      id: 2,
-      title: "Deploy application to cluster",
-    },
-    {
-      id: 3,
-      title: "Configure persistent volumes",
-    },
-  ];
+  const todos = await (
+    await fetch("http://todo-app-backend-svc:1234/todos")
+  ).json();
 
   return c.render(
     <>
@@ -80,13 +69,16 @@ app.get("/", async (c) => {
       <div style="max-width: 32rem; margin: 2rem auto; display: flex; align-items: center; flex-direction: column;">
         <h2>Todos</h2>
         <div style="display: flex; gap: 1rem;">
-          <input
-            type="text"
-            minlength={0}
-            maxlength={140}
-            placeholder="Enter a new todo (max. 140 characters)"
-          />
-          <button>Send</button>
+          <form action="/todos" method="post">
+            <input
+              type="text"
+              minlength={0}
+              maxlength={140}
+              placeholder="Enter a new todo (max. 140 characters)"
+              name="title"
+            />
+            <button type="submit">Send</button>
+          </form>
         </div>
         <ul>
           {todos.map((todo) => (

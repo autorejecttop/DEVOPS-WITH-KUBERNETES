@@ -12,6 +12,13 @@ spec:
             path: "/"
             backend:
               service:
-                name: todo-app-svc
+                name: todo-app-frontend-svc
+                port:
+                  number: 1234
+          - pathType: Prefix
+            path: "/todos"
+            backend:
+              service:
+                name: todo-app-backend-svc
                 port:
                   number: 1234

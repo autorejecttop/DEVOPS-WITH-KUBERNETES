@@ -1,4 +1,4 @@
-# autorejecttop/todo-app:1.13
+# autorejecttop/todo-app:2.2
 
 Prerequisites:
 
