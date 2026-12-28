@@ -1,4 +1,4 @@
-# autorejecttop/log-and-ping:2.1
+# autorejecttop/log-and-ping:2.3
 
 Prerequisites:
 
@@ -7,12 +7,13 @@ Prerequisites:
 Ran:
 
 ```
+kubectl apply -f manifests/namespace.yaml
 kubectl apply -f manifests/
 ```
 
 Checked result using:
 
 ```
-firefox http://localhost:8081/pingpong # many times
-firefox http://localhost:8081/
+kubens exercises
+kubectl get all
 ```
