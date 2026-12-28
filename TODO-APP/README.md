@@ -7,11 +7,13 @@ Prerequisites:
 Ran:
 
 ```
+kubectl apply -f manifests/namespace.yaml
 kubectl apply -f manifests/
 ```
 
 Checked result using:
 
 ```
-firefox http://localhost:8081/
+kubens project
+kubectl get all
 ```

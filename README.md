@@ -21,3 +21,4 @@
 - [2.1.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/2.1/LOG-AND-PING)
 - [2.2.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/2.2/TODO-APP)
 - [2.3.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/2.3/LOG-AND-PING)
+- [2.4.](https://github.com/autorejecttop/DEVOPS-WITH-KUBERNETES/tree/2.4/TODO-APP)
